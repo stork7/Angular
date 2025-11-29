@@ -1,0 +1,12 @@
+<div class="random">
+  <button type="button" (click)="generate()">
+    Wylosuj liczbę (1–{{ max }})
+  </button>
+
+  @if (current !== undefined) {
+    <p>Wylosowana liczba: {{ current }}</p>
+    <p [style.color]="color">
+      {{ message }}
+    </p>
+  }
+</div>
