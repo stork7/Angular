@@ -1,0 +1,81 @@
+<h2>Dodaj nową osobę</h2>
+
+<form (ngSubmit)="save()">
+  <div>
+    <label>
+      Imię:
+      <input
+        type="text"
+        [(ngModel)]="person.firstName"
+        name="firstName"
+        required
+      />
+    </label>
+  </div>
+
+  <div>
+    <label>
+      Nazwisko:
+      <input
+        type="text"
+        [(ngModel)]="person.familyName"
+        name="familyName"
+        required
+      />
+    </label>
+  </div>
+
+  <div>
+    <label>
+      Wiek:
+      <input
+        type="number"
+        [(ngModel)]="person.age"
+        name="age"
+        min="0"
+      />
+    </label>
+  </div>
+
+  <fieldset>
+    <legend>Adres</legend>
+
+    <div>
+      <label>
+        Miasto:
+        <input
+          type="text"
+          [(ngModel)]="person.address.city"
+          name="city"
+        />
+      </label>
+    </div>
+
+    <div>
+      <label>
+        Ulica:
+        <input
+          type="text"
+          [(ngModel)]="person.address.street"
+          name="street"
+        />
+      </label>
+    </div>
+
+    <div>
+      <label>
+        Kod pocztowy:
+        <input
+          type="text"
+          [(ngModel)]="person.address.postCode"
+          name="postCode"
+        />
+      </label>
+    </div>
+  </fieldset>
+
+  <div>
+    <button type="submit">Zapisz</button>
+    <button type="button" (click)="cancel()">Anuluj</button>
+  </div>
+</form>
